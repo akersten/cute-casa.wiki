@@ -32,4 +32,13 @@ A list of all session variables follows. The **Set By** column indicates where t
 | email | Login | Yes | The user's email. |
 | cellphone | Login | No | The user's cell phone number. Optional information. |
 
-| cellphone |
+### Household Information
+
+These variables relate to the current household that the user is viewing and are set when the user selects the house at the household select screen (or automatically by the household select pass-through, when a user only belongs to one household).
+
+| Variable | Set By | Always Set? | Description |
+|----------|--------|-------------|-------------|
+| householdName | Household Select | Yes | The nickname of the current household. |
+| householdType | Household Select | Yes | The type of the current household. 1 for apt and 2 for house. |
+
+
