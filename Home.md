@@ -2,4 +2,4 @@ Welcome to the cute-casa wiki!
 
 | CuteCasa |
 |-------|
-| [[Session Variables|SessionVariables]] |
+| [[Session Variables|Session Variables]] |
