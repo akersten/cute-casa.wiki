@@ -9,13 +9,13 @@ Session variables are accessible in both code and templates.
 ### From Code
 
 ```python
-session['variablename'] = value    # set a session variable
-value = session['variablename']    # get a session variable
+session['variableName'] = value    # set a session variable
+value = session['variableName']    # get a session variable
 ```
 
 ### From Templates
 
-    {{ session['displayname'] }}
+    {{ session['variableName'] }}
 
 ## List of Session Variables
 
