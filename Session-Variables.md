@@ -31,6 +31,7 @@ A list of all session variables follows. The **Set By** column indicates where t
 | id | Login | Yes | The user's ID. |
 | email | Login | Yes | The user's email. |
 | cellphone | Login | No | The user's cell phone number. Optional information. |
+| admin    | Login  | Yes | Whether the user is a CuteCasa admin, and can access log viewers, instance configuration, etc. `True` if so, `False` otherwise. |
 
 ### Household Information
 
