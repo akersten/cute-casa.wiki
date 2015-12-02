@@ -39,6 +39,7 @@ These variables relate to the current household that the user is viewing and are
 
 | Variable | Set By | Always Set? | Description |
 |----------|--------|-------------|-------------|
+| householdId | Household Select | Yes | The id of the current household. |
 | householdName | Household Select | Yes | The nickname of the current household. |
 | householdType | Household Select | Yes | The type of the current household. 1 for apt and 2 for house. |
 
