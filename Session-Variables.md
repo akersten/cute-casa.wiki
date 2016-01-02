@@ -42,5 +42,5 @@ These variables relate to the current household that the user is viewing and are
 | householdId | Household Select | Yes | The id of the current household. |
 | householdName | Household Select | Yes | The nickname of the current household. |
 | householdType | Household Select | Yes | The type of the current household. 1 for apt and 2 for house. |
-
+| householdRelation | Household Select | Yes | The relation of the current user to this household. 1: Member; 2: Admin; 3: Pending Approval |
 
