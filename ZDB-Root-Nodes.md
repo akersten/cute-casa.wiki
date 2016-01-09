@@ -1,6 +1,6 @@
 # ZDB Root Nodes
 
-ZDB root nodes are objects (usually BTrees) that are accessible as an attribute of the `g.dog.zdb` object.
+ZDB root nodes are objects (usually BTrees) that are accessible as an attribute of the `g.dog.zdb.root` object.
 
 ## Root Nodes
 
