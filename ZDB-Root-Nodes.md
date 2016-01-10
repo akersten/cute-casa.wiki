@@ -6,5 +6,6 @@ ZDB root nodes are objects (usually BTrees) that are accessible as an attribute 
 
 | Node | Type | Description |
 |---|---|---|
-| households | BTree | The collection of household objects. |
 | globalSettings | _shared.GlobalSettings | Global CuteCasa instance settings. |
+| households | BTree | The collection of household objects. |
+| users | BTree | The collection of user objects. |
