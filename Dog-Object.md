@@ -1,6 +1,6 @@
 # Dog Object
 
-The dog object is a node on Flask's `g` object, `g.dog`. The dog object contains singletons that should be accessible to anything with access to the current Flask `g` singleton. The dog object and all of its nodes are created as new objects on every request, in the before request handler.
+The dog object is a node on Flask's `g` object, `g.dog`, populated before every request with references to singletons that were created at program startup.
 
 | Node | Type | Description |
 |---|---|---|
