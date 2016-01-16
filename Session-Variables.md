@@ -27,10 +27,8 @@ A list of all session variables follows. The **Set By** column indicates where t
 |----------|--------|-------------|-------------|
 | logged_in | Login | Yes         | Whether the user is logged in. `True` if this is a valid user session, not set otherwise. |
 | username  | Login | Yes         | The user's login username. |
-| displayname | Login | Yes       | The user's preferred name. |
 | id | Login | Yes | The user's ID. |
 | email | Login | Yes | The user's email. |
-| cellphone | Login | No | The user's cell phone number. Optional information. |
 | admin    | Login  | Yes | Whether the user is a CuteCasa admin, and can access log viewers, instance configuration, etc. `True` if so, `False` otherwise. |
 
 ### Household Information
