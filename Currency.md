@@ -1,0 +1,1 @@
+Currency is stored as integer-valued quantities of cents. (Alternatively, integer-valued quantities of the lowest denomination of your preferred currency). This avoids the reckless behavior of treating currency as a floating-point number.
