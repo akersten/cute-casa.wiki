@@ -9,6 +9,6 @@ CuteCasa is a multi-function web application and home automation interface.
 | The Framework | Guidelines |
 |---|---|
 | [[Directory Structure|Directory Structure]] | [[Currency | Currency]] |
-| [[Session Variables|Session Variables]] | |
-| [[Dog Object|Dog Object]] | |
-| [[ZDB Root Nodes|ZDB Root Nodes]] | |
+| [[Session Variables|Session Variables]] |
+| [[Dog Object|Dog Object]] |
+| [[ZDB Root Nodes|ZDB Root Nodes]] |
