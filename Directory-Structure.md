@@ -15,4 +15,10 @@ The top-level directories are organized as follows:
 
 ## Non-route paths
 
-Prefix directories and objects that don't correspond to any particular route with an underscore in their most relevant route folder. E.g. JS for modals lives in a `_modals` directory inside the closest route directory to where the modal is used.
+It is expected for the subdirectory structure of the following directories to be the same, as they all represent the same routes:
+
+* `templates` 
+* `static/js`
+* `src/route`
+
+If it is necessary to introduce items that do not correspond to a route in one of these folders, prefix the directories and objects that don't correspond to any particular route with an underscore in their most relevant route folder. E.g. JS for modals lives in a `_modals` directory inside the closest route directory to where the modal is used.
