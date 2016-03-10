@@ -5,7 +5,7 @@ The CuteCasa directory structure centers around Flask's notion of routes. The ar
 The top-level directories are organized as follows:
 
 * `src` - Contains all the code for CuteCasa
-  * `core` is where most of the functionality lives, including **models** for the ZDB objects.
+  * `core` is where most of the functionality lives, including **models** for the ZDB objects. Some of the `.py` files in these directories contain both a model and static web functions (e.g. `household.py` has both the model for a `Household` object, as well as methods like `getHouseholdsForUser`).
   * `route` is where the **controllers** live.
 * `templates` is where the **views** live.
 * `test` has the following subdirectories:
