@@ -12,6 +12,8 @@ The top-level directories are organized as follows:
   * `core` contains unit tests for the core (non-route/controller) functionality.
 * `static` has the static assets for CuteCasa
   * `js` is where JS files for the views live. The directory structure here is the same as the `templates` folder.
+* `deps` contains 3rd-party dependencies that get copied into corresponding `bin` folders within the above structure upon building the project.
+  * This is so we can keep configuration for e.g. Sass frameworks easy to build, but decouple the external libraries from the core project.
 
 ## Non-route paths
 
